@@ -1,12 +1,16 @@
-I'm a cognitive designer; My job is to control complexity and make things understandable for the human[^1] mind. 
+I'm a cognitive designer; My job is to make things understandable for the human[^1] mind. 
 
-Most of the software below has been build with AI to solve a problem fast, once a project is feature-complete, the consecutive versions will be about cleaning up the code-base and the UIs to see the difference in understandability, or to discover where is the threshold where a human can no longer understand what AI has generated, or where AI becomes too fragile to trust in the present moment (as of November 2026). 
+Most software is too complicated to maintain, too large to run efficiently, too difficult or unpredictable to use, and increasingly more prone to faulty behavior. And today, AI has multiplied the same problems beyond repair.
 
-These projects are not meant to be used by non-technical people, they are experiments and will constantly change, also they are mostly focused on my own use cases, so each repository has Issues and Pull Requests disabled.
+The only solution to those problems, as far as I can tell, is to rethink things from first principles; when something is wrong, **rebuild the thing, don't improve it**. Perhaps paradoxically, today AI has made feasible such an ambitious task by quickly modeling and exploring ideas that can become the seed for something truly new.
 
-However, if you are interested in seeing some of these projects become a real product, you can sponsor the development and I'll put more effort to it. Depending on the sponsorship, I can also work on a project full time.
+The projects below are my attempts to make things as simple as possible at different levels of abstraction and for different purposes. From the identification of fundamental problems and their solutions, to end-user interfaces that isolate complex things, making them simpler to interact with.
 
-My email is available on this profile for any requests.
+To build something truly new and better, it's necessary to understand the actual problem and what the best solution can be, the ideal is to come up with something that prevents the problems from appearing in the first place, so that means projects will go through different phases: modifying existing software, fast AI prototyping to explore ideas, isolation of existing projects by designing new interfaces, rewriting documentation, visual aesthetic changes, etc. Each phase can uncover where the problems are, what is irreducible complexity, and where something completely new can start.
+
+Some of these projects are consumer products too, their purpose itself is not new or transcendental, like a movie catalog/player, but they create accessible contexts to discover deep problems, from how to organize visual information based on cognitive capacities, to how to do low level video transcoding simpler.
+
+Some projects, like [TimeTracker](https://github.com/objectiveprover/TimeTracker), are just utilities that I use while working on the important stuff.
 
 <br><br>
 
