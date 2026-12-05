@@ -31,10 +31,6 @@ https://github.com/objectiveprover/CaddyMan
 
 https://github.com/objectiveprover/ServiceMan
 
-### Emacs — Text Editor `Ongoing`
-
-https://github.com/objectiveprover/.emacs.d
-
 <br><br>
 
 ## 2. Self-hosted Applications
@@ -62,6 +58,10 @@ https://github.com/objectiveprover/Petri
 ### Specs — Standards and Conventions `Ongoing`
 
 https://github.com/objectiveprover/Specs
+
+### Emacs — Text Editor `Ongoing`
+
+https://github.com/objectiveprover/.emacs.d
 
 <br><br>
 
