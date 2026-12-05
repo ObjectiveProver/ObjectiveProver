@@ -21,7 +21,7 @@ Some projects, like [TimeTracker](https://github.com/objectiveprover/TimeTracker
 
 <br><br>
 
-## 1. Terminal tools
+## 1. Systems Programming
 
 ### CaddyMan — Manager for Self-Hosted Server Applications `Prototype`
 
@@ -37,21 +37,7 @@ https://github.com/objectiveprover/.emacs.d
 
 <br><br>
 
-## 3. Learning
-
-### Petri — Programming Experiments `Ongoing`
-
-https://github.com/objectiveprover/Petri
-
-<br><br>
-
-## 4. Specs, Standards and Conventions `Ongoing`
-
-https://github.com/objectiveprover/Specs
-
-<br><br>
-
-## 5. Self-hosted Personal Applications
+## 2. Self-hosted Applications
 
 ### Bookshelf — Ebook Manager `Prototype`
 
@@ -65,9 +51,17 @@ https://github.com/objectiveprover/Cinema
 
 https://github.com/objectiveprover/Archive
 
-### Desk — Sell Open Source Support `Prototype`
+<br><br>
 
-https://github.com/objectiveprover/Desk
+## 3. Internal
+
+### Petri — Programming Exploration and Small Projects `Ongoing`
+
+https://github.com/objectiveprover/Petri
+
+### Specs — Standards and Conventions `Ongoing`
+
+https://github.com/objectiveprover/Specs
 
 <br><br>
 
