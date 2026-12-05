@@ -23,13 +23,13 @@ Some projects, like [TimeTracker](https://github.com/objectiveprover/TimeTracker
 
 ## 1. Systems Programming
 
-### CaddyMan — Manager for Self-Hosted Server Applications `Prototype`
-
-https://github.com/objectiveprover/CaddyMan
-
 ### ServiceMan — Manager for Systemd Units `Prototype`
 
 https://github.com/objectiveprover/ServiceMan
+
+### CaddyMan — Manager for Self-Hosted Server Applications `Prototype`
+
+https://github.com/objectiveprover/CaddyMan
 
 <br><br>
 
@@ -38,10 +38,6 @@ https://github.com/objectiveprover/ServiceMan
 ### Bookshelf — Ebook Manager `Prototype`
 
 https://github.com/objectiveprover/Bookshelf
-
-### Cinema — Media Server `Prototype`
-
-https://github.com/objectiveprover/Cinema
 
 ### Archive — Save and Archive Web Content `Prototype`
 
