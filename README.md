@@ -37,14 +37,6 @@ https://github.com/objectiveprover/.emacs.d
 
 <br><br>
 
-## 2. Utilities
-
-### TimeTracker — Timer Widget for Omarchy Linux `Prototype`
-
-https://github.com/objectiveprover/TimeTracker
-
-<br><br>
-
 ## 3. Learning
 
 ### Petri — Programming Experiments `Ongoing`
