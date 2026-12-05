@@ -53,7 +53,7 @@ https://github.com/objectiveprover/Archive
 
 <br><br>
 
-## 3. Internal
+## 3. Other
 
 ### Petri — Programming Exploration and Small Projects `Ongoing`
 
