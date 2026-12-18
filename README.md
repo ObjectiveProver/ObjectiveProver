@@ -33,18 +33,6 @@ https://github.com/objectiveprover/CaddyMan
 
 <br><br>
 
-## 2. Self-hosted Applications
-
-### Bookshelf — Ebook Manager `Prototype`
-
-https://github.com/objectiveprover/Bookshelf
-
-### Archive — Save and Archive Web Content `Prototype`
-
-https://github.com/objectiveprover/Archive
-
-<br><br>
-
 ## 3. Other
 
 ### Petri — Programming Exploration and Small Projects `Ongoing`
